@@ -283,6 +283,7 @@ class LeaveRequestResource extends Resource
                                 }),
                         ]),
                     FileUpload::make('documents')
+                        ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/gif', 'image/webp', 'application/pdf'])
                         ->label(__('cranberry-punch::cranberry-punch.leave.input.document')),
                     // select::make('status')
                     //     ->label('Status')
